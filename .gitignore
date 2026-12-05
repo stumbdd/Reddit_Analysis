@@ -8,4 +8,3 @@ data/rejected/*
 !data/rejected/.gitkeep
 src/visualizations/*
 !src/visualizations/.gitkeep
-.gitattributes
