@@ -42,15 +42,9 @@ python -m venv .venv
 .\.venv\Scripts\python.exe main.py
 ```
 
-Загрузчик пропускает готовые файлы
+Загрузчик пропускает готовые файлы. 
 Прерванный файл скачивается заново при следующем запуске
 
 `.env.example` нужно скопировать в `.env` и заполнить `DB_USER`, `DB_PASSWORD`, `DB_NAME`. 
+
 `DB_HOST` и `DB_PORT` по умолчанию - `localhost` и `5432`
-
-Отдельный запуск анализа/графиков по уже загруженной БД:
-
-```powershell
-.\.venv\Scripts\python.exe -m src.analytics
-.\.venv\Scripts\python.exe -m src.visualize
-```
