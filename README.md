@@ -36,12 +36,13 @@ Reddit_Analysis/
 
 ```powershell
 python -m venv .venv
+.venv\Scripts\activate
 .\.venv\Scripts\python.exe -m pip install -r requirements.txt
 .\.venv\Scripts\python.exe download_data.py
 .\.venv\Scripts\python.exe main.py
 ```
 
-Загрузчик берёт первый файл каждого сабреддита и пропускает готовые файлы
+Загрузчик пропускает готовые файлы
 Прерванный файл скачивается заново при следующем запуске
 
 `.env.example` нужно скопировать в `.env` и заполнить `DB_USER`, `DB_PASSWORD`, `DB_NAME`. 
